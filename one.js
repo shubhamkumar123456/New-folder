@@ -96,6 +96,7 @@
 // console.log(arr[3][2])
 // console.log(arr[2].age)
 
+// find the products name whose price is between 10 to 50 k including 10 and 50
 
 let products = [
     {name:"iphone", price:80000, rating:4.5},
@@ -106,3 +107,4 @@ let products = [
     {name:"One plus", price:33000, rating:3.5},
 ]
 
+// https://github.com/shubhamkumar123456/New-folder.git
